@@ -22,7 +22,7 @@ Copy `kdp_series_readthrough/cli.py` into your project and run `python cli.py --
 
 Prerequisites: **Python 3.8+** and **pip**. No third-party packages are required.
 
-## Quick start
+## Usage
 
 Run `kdr --help` to see the full option list.
 
