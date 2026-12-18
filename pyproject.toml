@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-series-readthrough-analyzer"
+version = "1.0.0"
+description = "Python CLI for indie authors: estimate series readthrough and borrow revenue per book from KDP reports."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = []
+
+[project.scripts]
+kdr = "kdp_series_readthrough.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kdp_series_readthrough*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
